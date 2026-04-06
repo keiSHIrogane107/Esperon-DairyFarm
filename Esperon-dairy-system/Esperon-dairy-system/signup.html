@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - Esperon Dairy Farm Management System</title>
+    <meta name="description" content="Create an account for Esperon Dairy Farm Management System">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- JS -->
+    <script src="js/signup.js" defer></script>
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="assets/logo.jpg" alt="Esperon Dairy Farm Logo">
+                Esperon Dairy Farm
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <div class="container d-flex justify-content-center align-items-center">
+            <div class="card p-5 shadow signup-card fade-in">
+                <div class="text-center mb-4">
+                    <i class="fas fa-user-plus fa-3x text-primary mb-3"></i>
+                    <h3 class="fw-bold">Create Account</h3>
+                    <p class="text-muted">Join Esperon Dairy Farm Management System</p>
+                </div>
+
+                <form id="signupForm">
+                    <div class="mb-4">
+                        <label for="newUsername" class="form-label fw-semibold">
+                            <i class="fas fa-user me-2"></i>Username
+                        </label>
+                        <input type="text" id="newUsername" class="form-control" placeholder="Choose a username" required>
+                    </div>
+
+                    <div class="mb-4">
+                        <label for="newPassword" class="form-label fw-semibold">
+                            <i class="fas fa-lock me-2"></i>Password
+                        </label>
+                        <input type="password" id="newPassword" class="form-control" placeholder="Create a password" required>
+                    </div>
+
+                    <button type="submit" class="btn btn-custom w-100 mb-3">
+                        <i class="fas fa-user-plus me-2"></i>Create Account
+                    </button>
+
+                    <div class="text-center mb-3">
+                        <span class="text-muted">or</span>
+                    </div>
+
+                    <!-- Social Signup Buttons (Requires backend OAuth integration) -->
+                    <button type="button" class="btn social-btn google w-100 mb-2" onclick="signupWithGoogle()">
+                        <img class="social-btn-img" src="assets/google-logo.png" alt="Google">Sign up with Google
+                    </button>
+
+                    <button type="button" class="btn social-btn facebook w-100 mb-3" onclick="signupWithFacebook()">
+                        <img class="social-btn-img" src="assets/facebook-logo.png" alt="Facebook">Sign up with Facebook
+                    </button>
+                </form>
+
+                <div class="text-center">
+                    <p class="mb-0">Already have an account?
+                        <a href="login.html" class="text-decoration-none fw-semibold">Sign in here</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

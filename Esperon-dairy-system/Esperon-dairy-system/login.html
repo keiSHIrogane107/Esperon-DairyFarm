@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Esperon Dairy Farm Management System</title>
+    <meta name="description" content="Login to Esperon Dairy Farm Management System">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- JS -->
+    <script src="js/login.js" defer></script>
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="assets/logo.jpg" alt="Esperon Dairy Farm Logo">
+                Esperon Dairy Farm
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <div class="container d-flex justify-content-center align-items-center">
+            <div class="card p-5 shadow login-card fade-in">
+                <div class="text-center mb-4">
+                    <i class="fas fa-user-circle fa-3x text-primary mb-3"></i>
+                    <h3 class="fw-bold">Welcome Back</h3>
+                    <p class="text-muted">Please sign in to your account</p>
+                </div>
+
+                <form id="loginForm">
+                    <div class="mb-4">
+                        <label for="username" class="form-label fw-semibold">
+                            <i class="fas fa-user me-2"></i>Username
+                        </label>
+                        <input type="text" id="username" class="form-control" placeholder="Enter your username" required>
+                    </div>
+
+                    <div class="mb-4">
+                        <label for="password" class="form-label fw-semibold">
+                            <i class="fas fa-lock me-2"></i>Password
+                        </label>
+                        <input type="password" id="password" class="form-control" placeholder="Enter your password" required>
+                    </div>
+
+                    <button type="submit" class="btn btn-custom w-100 mb-3">
+                        <i class="fas fa-sign-in-alt me-2"></i>Login
+                    </button>
+
+                    <div class="text-center mb-3">
+                        <span class="text-muted">or</span>
+                    </div>
+
+                    <!-- Social Login Buttons (Requires backend OAuth integration) -->
+                    <button type="button" class="btn social-btn google w-100 mb-2" onclick="loginWithGoogle()">
+                        <img class="social-btn-img" src="assets/google-logo.png" alt="Google">Continue with Google
+                    </button>
+
+                    <button type="button" class="btn social-btn facebook w-100 mb-3" onclick="loginWithFacebook()">
+                        <img class="social-btn-img" src="assets/facebook-logo.png" alt="Facebook">Continue with Facebook
+                    </button>
+                </form>
+
+                <div class="text-center">
+                    <p class="mb-0">Don't have an account?
+                        <a href="signup.html" class="text-decoration-none fw-semibold">Create one here</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
